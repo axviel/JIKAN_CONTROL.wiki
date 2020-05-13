@@ -1,5 +1,5 @@
 ### Manual is also in PDF
-Here you can see the application manual in web from, or you can download the [PDF](files/Capstone_Manual.pdf "PDF")
+You can stay here to see the application manual in web from, or you can download the [PDF](files/Capstone_Manual.pdf "PDF")
 
 ## What is Jikan Control?
 Jikan Control is an application that can be treated as an intelligent calendar for students. The intelligent part comes from it being able to predict a students performance in an exam based on their study time and previous exam results.
