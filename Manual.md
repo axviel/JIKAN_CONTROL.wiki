@@ -1,4 +1,4 @@
-# Manual
+### Manual is also in PDF
 Here you can see the application manual in web from, or you can download the [PDF](files/Capstone_Manual.pdf "PDF")
 
 ## What is Jikan Control?
